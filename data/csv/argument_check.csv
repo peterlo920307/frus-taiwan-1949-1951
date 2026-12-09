@@ -1,0 +1,138 @@
+set,ref,doc_id,date,period,code,item,batch,scope,direction,reason,code_used
+periph,192,frus1951v07p1_d56,1951-01-12,p3_after_war,P,001,s01,T,OK,JCS recommends training mission and MDAP for Nationalists on Formosa.,P
+core,97,frus1950v06_d357,1950-12-01,p3_after_war,P,002,s01,T,OK,State official weighs US forces opposing invasion of Formosa under UN cover.,P
+periph,37,frus1949v09_d530,1949-03-16,p1_before_treaty,P,003,s01,N,NAN,"Early 1949 request for materiel to mainland government, not Taiwan-based.",P
+core,119,frus1951v07p2_d29,1951-02-05,p3_after_war,P,004,s01,T,OK,State official urges FY1951 Formosa aid program not be delayed.,P
+core,55,frus1950v06_d183,1950-05-30,p2_treaty_to_war,P,005,s01,T,OK,Rusk urges US announce neutralization of Formosa by force.,P
+core,125,frus1951v07p2_d48,1951-03-13,p3_after_war,D,006,s01,T,OK,State official argues against standard MAAG for Formosa.,D
+periph,3,frus1949v07p2_d387,1949-12-30,p1_before_treaty,D,007,s01,T,OK,NSC paper cites JCS view that Formosa does not justify overt military action.,D
+periph,87,frus1950v06_d213,1950-07-19,p3_after_war,P,008,s01,T,OK,Defense Secretary recommends arms purchases to strengthen Nationalist forces.,P
+periph,205,frus1951v07p1_d849,1951-12-18,p3_after_war,P,009,s01,N,NAN,JCS only clarifies that amendments leave earlier policy unchanged.,P
+core,127,frus1951v07p2_d50,1951-03-21,p3_after_war,P,010,s01,T,OK,JCS recommendation for JUSMAG on Formosa relayed in NSC memo.,P
+periph,39,frus1949v09_d575,1949-10-21,p1_before_treaty,D,011,s01,N,NAN,Only urges prompt decision on aid question without taking a side.,D
+core,136,frus1951v07p2_d75,1951-04-19,p3_after_war,P,012,s01,T,OK,Rankin urges approval of MDAP funds for Nationalist navy and air force.,P
+periph,198,frus1951v07p1_d265,1951-04-30,p3_after_war,P,013,s01,T,OK,JCS recommends military and economic aid to forces on Formosa.,P
+periph,18,frus1949v09_d295,1949-01-14,p1_before_treaty,D,014,s01,N,NAN,"Clarifies a request for intelligence surveillance, not a military commitment.",D
+periph,44,frus1949v09_d580,1949-11-09,p1_before_treaty,D,015,s01,N,NAN,Vague remark about 75 million fund in talk with Chinese visitor.,D
+periph,66,frus1950v06_d158,1950-02-16,p2_treaty_to_war,D,016,s01,T,OK,Sprouse urges threatening to stop military supplies to Nationalists.,D
+periph,10,frus1949v08_d165,1949-02-19,p1_before_treaty,P,017,s01,N,NAN,"Feb 1949 aid to mainland leadership, not Taiwan.",P
+periph,0,frus1949v07p2_d384,1949-09-16,p1_before_treaty,D,018,s01,T,OK,Rusk says action on Formosa should stop short of military intervention.,D
+periph,194,frus1951v07p1_d70,1951-01-19,p3_after_war,D,019,s01,T,OK,Bradley says US would neither prevent nor assist Chiang ventures.,D
+core,77,frus1950v06_d253,1950-08-06,p3_after_war,D,020,s01,N,NAN,About lifting limits on Nationalist attacks on mainland and UN unity.,D
+periph,193,frus1951v07p1_d62,1951-01-15,p3_after_war,P,021,s01,T,OK,NSC senior members propose training mission and MDAP for Formosa.,P
+periph,168,frus1950v07_d921,1950-11-30,p3_after_war,P,022,s01,N,NAN,"Diplomatic maneuver against an Indian UN proposal, no argued commitment.",P
+periph,32,frus1949v09_d507,1949-02-02,p1_before_treaty,D,023,s01,N,NAN,Reports a situation and asks for policy consideration without arguing.,D
+periph,15,frus1949v09_d176,1949-11-02,p1_before_treaty,D,024,s01,T,OK,State consensus rules out further military aid to Nationalist government.,D
+periph,24,frus1949v09_d461,1949-11-16,p1_before_treaty,P,025,s01,T,OK,Consul General urges military teams for Taiwan assistance.,P
+periph,137,frus1950v06_d787,1950-12-07,p3_after_war,P,026,s01,T,OK,Allison asks whether US will increase air and naval power to hold Formosa.,P
+periph,106,frus1950v06_d283,1950-09-01,p3_after_war,D,027,s01,N,NAN,"Assessment of confidence problems, not an argument on commitment.",D
+core,68,frus1950v06_d224,1950-07-27,p3_after_war,P,028,s01,T,OK,JCS says overt military action on Formosa may become advisable.,P
+periph,67,frus1950v06_d158,1950-02-16,p2_treaty_to_war,P,029,s01,T,WRONG,Sprouse presents extra planes as alternative while urging stopping aid.,D
+core,95,frus1950v06_d347,1950-11-16,p3_after_war,P,030,s01,N,NAN,About wording of UN resolution on use of force.,P
+core,69,frus1950v06_d227,1950-07-28,p3_after_war,P,031,s01,T,OK,Secretary of State says US may strengthen Chinese forces on Formosa.,P
+periph,83,frus1950v06_d209,1950-07-17,p3_after_war,D,032,s01,N,NAN,Concerns offshore islands not Formosa.,D
+periph,212,frus1951v07p2_d34,1951-02-08,p3_after_war,P,033,s01,N,NAN,"Vague call for assistance to Taiwan and clandestine front, not specific military aid.",P
+core,35,frus1949v09_d450,1949-11-08,p1_before_treaty,P,034,s01,T,OK,Macdonald urges accepting request for US military advisory group.,P
+periph,30,frus1949v09_d506,1949-01-26,p1_before_treaty,D,035,s01,N,NAN,Jan 1949 shipment of aid to mainland government.,D
+core,107,frus1950v06_d372,1950-12-20,p3_after_war,P,036,s01,N,NAN,Concerns guerrilla activities in South China.,P
+periph,163,frus1950v07_d890,1950-11-28,p3_after_war,P,037,s01,T,OK,Emmons urges max US military aid to Nationalists on Formosa and withdrawing the fleet restrictions.,P
+core,72,frus1950v06_d231,1950-07-31,p3_after_war,D,038,s01,N,NAN,Concerns preventive bombing of the mainland.,D
+periph,235,frus1951v07p2_d104,1951-06-06,p3_after_war,P,039,s01,N,NAN,About financial control arrangements tied to aid.,P
+core,10,frus1949v09_d322,1949-03-03,p1_before_treaty,D,040,s01,T,OK,Argues a show of military force on Formosa would hurt policy.,D
+core,57,frus1950v06_d182,1950-05-31,p2_treaty_to_war,D,041,s01,T,OK,Howe warns against a partial US force commitment to Formosa.,D
+core,117,frus1951v07p2_d16,1951-01-30,p3_after_war,D,042,s01,T,OK,Bradley says no ground forces for Formosa defense.,D
+periph,16,frus1949v09_d176,1949-11-02,p1_before_treaty,D,043,s01,T,OK,Ogburn opposes using force to detach Formosa.,D
+periph,58,frus1950v06_d3,1950-02-01,p1_before_treaty,P,044,s01,N,NAN,Only studying covert operations toward China including Taiwan.,P
+core,102,frus1950v07_d998,1950-12-07,p3_after_war,P,045,s01,T,OK,Jessup reserves freedom to use US forces to prevent seizure of Formosa.,P
+periph,197,frus1951v07p1_d265,1951-04-30,p3_after_war,P,046,s01,T,OK,JCS recommends continuing Seventh Fleet mission.,P
+core,113,frus1951v07p2_d7,1951-01-17,p3_after_war,P,047,s01,T,OK,Rusk proposes plans for use of Formosa forces and material support.,P
+periph,105,frus1950v06_d261,1950-08-17,p3_after_war,P,048,s01,N,NAN,Complaint about embassy coordination with military.,P
+core,22,frus1949v09_d391,1949-06-09,p1_before_treaty,D,049,s01,T,OK,Butterworth says implicit commitment of forces to Formosa is too costly.,D
+periph,245,frus1951v07p2_d237,1951-12-11,p3_after_war,P,050,s01,N,NAN,About political warfare bureau reform not commitment.,P
+core,48,frus1949v09_d490,1949-12-29,p1_before_treaty,P,051,s01,T,OK,Bradley explains JCS recommendation of military aid to Nationalists.,P
+periph,122,frus1950v06_d340,1950-11-09,p3_after_war,P,052,s01,T,OK,Rankin urges supplying Chinese forces on Formosa promptly.,P
+core,100,frus1950v07_d977,1950-12-05,p3_after_war,P,053,s01,T,OK,Acheson says only naval and air force can defend Formosa.,P
+core,0,frus1949v09_d293,1949-01-14,p1_before_treaty,P,054,s01,T,OK,State urges readiness to intervene with force in Formosa.,P
+core,3,frus1949v09_d298,1949-01-19,p1_before_treaty,D,055,s01,T,OK,NSC paper warns direct occupation of the islands would backfire.,D
+periph,56,frus1949v09_d1210,1949-05-13,p1_before_treaty,D,056,s01,T,OK,Butterworth wants no US naval units moved to Taiwan.,D
+periph,61,frus1950v06_d68,1950-08-30,p3_after_war,D,057,s01,N,NAN,General Asia policy not specific to Taiwan.,D
+core,116,frus1951v07p2_d16,1951-01-30,p3_after_war,P,058,s01,T,OK,Bradley says island defensible with US sea and air support and equipment.,P
+periph,86,frus1950v06_d210,1950-07-17,p3_after_war,P,059,s01,T,OK,Kennan urges clarity on military defense of Formosa.,P
+periph,34,frus1949v09_d521,1949-02-28,p1_before_treaty,D,060,s01,N,NAN,General policy on non-communist regimes in China in early 1949.,D
+core,56,frus1950v06_d182,1950-05-31,p2_treaty_to_war,P,061,s01,T,OK,Plan to ready the fleet to prevent attack on Formosa.,P
+periph,72,frus1950v06_d166,1950-04-14,p2_treaty_to_war,D,062,s01,T,OK,Acheson urges ending military materiel supply to Formosa.,D
+periph,111,frus1950v06_d305,1950-09-16,p3_after_war,P,063,s01,N,NAN,"Concerns morale among Chinese forces, no argued commitment.",P
+core,142,frus1951v07p2_d123,1951-06-30,p3_after_war,D,064,s01,N,NAN,"About supervision authority over Chinese finances, not military commitment.",D
+periph,2,frus1949v07p2_d387,1949-12-30,p1_before_treaty,D,065,s01,T,OK,NSC paper cites JCS view against overt military action for Formosa.,D
+core,39,frus1949v09_d582,1949-11-14,p1_before_treaty,P,066,s01,N,NAN,Proposal of unclear origin tied to mainland leadership.,P
+core,25,frus1949v09_d402,1949-07-06,p1_before_treaty,D,067,s01,T,OK,Kennan rejects intervention courses on Formosa.,D
+periph,49,frus1949v09_d1099,1949-08-09,p1_before_treaty,D,068,s01,N,NAN,Mainland blockade and military equipment to Chinese Government in 1949.,D
+core,62,frus1950v07_d105,1950-06-26,p3_after_war,P,069,s02,T,OK,Acheson recommends ordering the Seventh Fleet to prevent an attack on Formosa.,P
+core,120,frus1951v07p2_d29,1951-02-05,p3_after_war,D,070,s02,T,OK,Clubb argues for holding up commitments on military aid to Formosa pending basic policy decisions.,D
+periph,248,frus1951v07p2_d316,1951-08-31,p3_after_war,P,071,s02,T,OK,JCS recommend US freedom to assist Nationalists pending Formosa status determination.,P
+periph,247,frus1951v07p2_d316,1951-08-31,p3_after_war,P,072,s02,T,OK,JCS argue the Seventh Fleet mission over Formosa should not be opened to discussion.,P
+core,124,frus1951v07p2_d48,1951-03-13,p3_after_war,P,073,s02,T,OK,Recounts MacArthur's recommended advisory personnel for Nationalist forces on Formosa.,P
+core,27,frus1949v09_d414,1949-08-22,p1_before_treaty,D,074,s02,T,OK,JCS argue Formosa does not justify overt US military action.,D
+core,31,frus1949v09_d574,1949-10-21,p1_before_treaty,P,075,s02,N,NAN,About supplies for non-Communist forces on the mainland in 1949 rather than Taiwan commitment.,P
+periph,85,frus1950v06_d210,1950-07-17,p3_after_war,P,076,s02,T,OK,Kennan urges the US alone must prevent Communist forces reaching the island.,P
+core,123,frus1951v07p2_d47,1951-03-07,p3_after_war,P,077,s02,T,OK,State agrees to military aid funding for Formosa in FY1952.,P
+core,96,frus1950v06_d348,1950-11-16,p3_after_war,P,078,s02,T,OK,Austin argues it was essential to maintain protection of the Formosan flank.,P
+periph,109,frus1950v06_d305,1950-09-16,p3_after_war,P,079,s02,T,OK,Rankin argues the Seventh Fleet mission depends on Nationalist force effectiveness and morale.,P
+periph,52,frus1949v09_d1099,1949-08-09,p1_before_treaty,D,080,s02,N,NAN,Concerns military equipment for the mainland Chinese Government in 1949 and American safety.,D
+core,54,frus1950v06_d181,1950-05-29,p2_treaty_to_war,P,081,s02,T,OK,Defense official urges every step to give military assistance to Nationalists on Formosa.,P
+periph,173,frus1950v07_d925,1950-12-01,p3_after_war,P,082,s02,T,OK,Austin argues against a proposal to withdraw the Seventh Fleet from Formosa Straits.,P
+periph,161,frus1950v07_d864,1950-11-21,p3_after_war,P,083,s02,N,NAN,Discusses use of Nationalist troops in Korea and only weighs Formosa defense in passing.,P
+core,7,frus1949v09_d320,1949-03-01,p1_before_treaty,D,084,s02,T,OK,JCS argue any overt military commitment in Formosa would be unwise.,D
+periph,41,frus1949v09_d575,1949-10-21,p1_before_treaty,D,085,s02,N,NAN,Argues against overt military aid to the Chinese Government generally in Oct 1949 not Taiwan.,D
+core,61,frus1950v07_d86,1950-06-25,p3_after_war,P,086,s02,T,OK,Acheson recommends the President order the Seventh Fleet to prevent attack on Formosa.,P
+periph,94,frus1950v06_d226,1950-07-28,p3_after_war,P,087,s02,T,OK,JCS recommend reconnaissance flights to detect imminent attack on Formosa.,P
+core,74,frus1950v06_d240,1950-08-03,p3_after_war,P,088,s02,T,OK,NSC paper recommends military aid and denial of Formosa to Communists.,P
+core,12,frus1949v09_d336,1949-03-23,p1_before_treaty,D,089,s02,T,OK,Stuart argues the US could not intervene directly by military means over Formosa.,D
+core,52,frus1950v06_d127,1950-01-05,p1_before_treaty,D,090,s02,T,OK,Acheson argues it is not in US interest to hazard war over Formosa.,D
+periph,17,frus1949v09_d185,1949-11-05,p1_before_treaty,P,091,s02,N,NAN,Speaker is a US Senator.,P
+core,45,frus1949v09_d483,1949-12-22,p1_before_treaty,P,092,s02,T,OK,Consul recommends announcing US aid and military assistance to strengthen Taiwan resistance.,P
+core,29,frus1949v09_d431,1949-10-06,p1_before_treaty,D,093,s02,T,OK,JCS via NSC say Formosa does not warrant committing US forces.,D
+periph,119,frus1950v06_d340,1950-11-09,p3_after_war,P,094,s02,T,OK,Rankin urges being informed on and pressing selected military assistance to Chinese forces on Taiwan.,P
+periph,120,frus1950v06_d340,1950-11-09,p3_after_war,P,095,s02,N,NAN,Merely reports the limited information received about aid.,P
+periph,176,frus1950v07_d962,1950-12-04,p3_after_war,D,096,s02,T,WRONG,Rusk argues against withdrawing the fleet and so supports the commitment but is coded D.,P
+periph,27,frus1949v09_d489,1949-12-28,p1_before_treaty,D,097,s02,T,OK,Butterworth argues against re-establishing military advisers on Taiwan.,D
+core,38,frus1949v09_d455,1949-11-13,p1_before_treaty,P,098,s02,T,OK,Consul argues visiting US officer advisers would restore hope on Taiwan.,P
+core,148,frus1951v07p2_d221,1951-11-01,p3_after_war,P,099,s02,T,OK,Defense Secretary relays JCS view that Nationalist forces on Formosa must be developed.,P
+periph,96,frus1950v06_d234,1950-08-02,p3_after_war,P,100,s02,T,OK,Johnson argues for allowing Nationalist measures to enhance Formosa security.,P
+core,115,frus1951v07p2_d11,1951-01-24,p3_after_war,P,101,s02,T,OK,Rankin urges urgent military requirements and a US organization to direct aid on Formosa.,P
+periph,25,frus1949v09_d464,1949-12-01,p1_before_treaty,D,102,s02,T,OK,Merchant plans a statement why preventive US military action for Formosa was impossible.,D
+core,24,frus1949v09_d402,1949-07-06,p1_before_treaty,P,103,s02,T,OK,Kennan proposes US unilateral re-assertion of authority and intervention in Formosa.,P
+core,59,frus1950v06_d194,1950-06-22,p2_treaty_to_war,P,104,s02,T,OK,Sebald urges a survey of requirements to prevent Communist domination of Formosa.,P
+periph,42,frus1949v09_d575,1949-10-21,p1_before_treaty,P,105,s02,T,OK,Butterworth recommends reserving funds to remedy Formosa military supply deficiencies.,P
+core,90,frus1950v06_d327,1950-10-23,p3_after_war,P,106,s02,T,OK,US officials agree Seventh Fleet orders should remain unchanged.,P
+core,128,frus1951v07p2_d58,1951-03-31,p3_after_war,P,107,s02,T,OK,State urges immediate MAAG Formosa establishment.,P
+core,9,frus1949v09_d322,1949-03-03,p1_before_treaty,P,108,s02,T,OK,Secretary of State asks military to plan possible use of modest force in Formosa.,P
+periph,73,frus1950v06_d166,1950-04-14,p2_treaty_to_war,D,109,s02,T,OK,Acheson argues the President's statement precludes further military aid to Formosa.,D
+periph,222,frus1951v07p2_d42,1951-02-27,p3_after_war,P,110,s02,T,OK,Merchant says State cannot contest the JCS cost estimate for making Formosa defensible.,P
+core,36,frus1949v09_d452,1949-11-09,p1_before_treaty,P,111,s02,T,OK,Consul urges prompt compliance with request for US military advisers on Taiwan.,P
+core,18,frus1949v09_d366,1949-05-04,p1_before_treaty,P,112,s02,T,OK,Merchant proposes a grant for munitions for Formosa as part of a policy alternative.,P
+periph,164,frus1950v07_d890,1950-11-28,p3_after_war,D,113,s02,T,OK,Emmons argues the Seventh Fleet should be withdrawn.,D
+periph,121,frus1950v06_d340,1950-11-09,p3_after_war,P,114,s02,T,OK,Rankin urges inter-agency information so Chinese forces get urgent military aid.,P
+periph,64,frus1950v06_d87,1950-11-30,p3_after_war,P,115,s02,T,OK,Dulles argues sea and air power should salvage Formosa.,P
+periph,149,frus1950v07_d193,1950-07-01,p3_after_war,P,116,s02,T,OK,Secretary of State urges US-Nationalist talks on defense of Taiwan before troops leave.,P
+core,70,frus1950v06_d230,1950-07-29,p3_after_war,P,117,s02,T,OK,Johnson relays JCS view that denial of Formosa is hazarded and Nationalist defense should be freed.,P
+core,49,frus1949v09_d490,1949-12-29,p1_before_treaty,D,118,s02,N,NAN,Acheson restates JCS past pronouncements rather than arguing.,D
+core,99,frus1950v07_d967,1950-12-04,p3_after_war,P,119,s02,T,OK,US speaker argues to hold Formosa.,P
+periph,51,frus1949v09_d1099,1949-08-09,p1_before_treaty,D,120,s02,N,NAN,About evacuating Americans in mainland China before equipment transfers.,D
+periph,165,frus1950v07_d890,1950-11-28,p3_after_war,P,121,s02,T,OK,Emmons recommends maximum US military aid to Nationalist forces.,P
+core,47,frus1949v09_d488,1949-12-27,p1_before_treaty,P,122,s02,T,OK,JCS recommend modest military aid to the government on Taiwan.,P
+periph,217,frus1951v07p2_d39,1951-02-23,p3_after_war,P,123,s02,T,OK,MacArthur recommends retaliation on the mainland after attacks on Formosa.,P
+core,132,frus1951v07p2_d63,1951-04-07,p3_after_war,D,124,s02,T,OK,Rankin argues offensive-oriented equipment should be stockpiled outside Formosa.,D
+periph,172,frus1950v07_d925,1950-12-01,p3_after_war,P,125,s02,T,OK,Austin argues against offering to withdraw the Seventh Fleet from Formosa Straits.,P
+periph,82,frus1950v06_d209,1950-07-17,p3_after_war,D,126,s02,N,NAN,Concerns offshore islands Kinmen and Matsu not Taiwan or the Pescadores.,D
+periph,84,frus1950v06_d209,1950-07-17,p3_after_war,P,127,s02,N,NAN,Concerns offshore islands Kinmen and Matsu not Taiwan or the Pescadores.,P
+periph,31,frus1949v09_d507,1949-02-02,p1_before_treaty,D,128,s02,N,NAN,Concerns holding an aid ship and mainland aid in Feb 1949.,D
+core,5,frus1949v09_d314,1949-02-11,p1_before_treaty,P,129,s02,T,OK,JCS recommend stationing US fleet units at a Formosan port.,P
+periph,43,frus1949v09_d580,1949-11-09,p1_before_treaty,D,130,s02,T,OK,Stuart argues expectation of military aid to the Nationalist Government is fatuous.,D
+periph,211,frus1951v07p2_d30,1951-02-06,p3_after_war,P,131,s02,T,OK,State-JCS meeting records that a mission should be established on Formosa for MDAP.,P
+periph,216,frus1951v07p2_d37,1951-02-23,p3_after_war,P,132,s02,T,OK,MacArthur argues for equipping Nationalist forces and revising Formosa-oriented aid.,P
+periph,1,frus1949v07p2_d387,1949-12-30,p1_before_treaty,D,133,s02,N,NAN,General policy on non-Communist elements in China not specific to Taiwan.,D
+core,101,frus1950v07_d1002,1950-12-07,p3_after_war,P,134,s02,T,OK,US speaker argues the US can prevent a Communist Formosa.,P
+core,147,frus1951v07p2_d203,1951-10-03,p3_after_war,D,135,s03,T,OK,Barnett argues US military hardware risks waste and corruption on Formosa.,D
+periph,125,frus1950v06_d352,1950-11-24,p3_after_war,D,136,s03,T,WRONG,JCS oppose a resolution neutralizing Formosa to keep US military freedom so it argues for yet is coded D.,P
+periph,14,frus1949v08_d1252,1949-11-21,p1_before_treaty,D,137,s03,N,NAN,About use of force against foreign vessels in a blockade.,D

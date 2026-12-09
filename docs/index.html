@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taiwan in FRUS, 1949–1951</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+<style>
+/* Layout: archive finding aid. Filter column + result list on the left, the opened document on the right; stacks on phones. */
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --line:#d9dde3; --fg:#1b2330; --muted:#5b6677; --accent:#1f4e8c; --accent-soft:#e3ecf8;
+  --pro:#1f4e8c; --pro-soft:#dfe9f7; --dis:#a4492a; --dis-soft:#f6e3da; --mark:#fff0b8; --mark-fg:#1b2330;
+  --display:"Source Serif 4",Georgia,"Times New Roman",serif; --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12161d; --panel:#1a2029; --line:#2d3542; --fg:#e4e8ee; --muted:#9aa5b5; --accent:#8db4ea; --accent-soft:#22324a;
+  --pro:#8db4ea; --pro-soft:#203047; --dis:#e7a084; --dis-soft:#3a2720; --mark:#5a4b12; --mark-fg:#f5ecc8; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12161d; --panel:#1a2029; --line:#2d3542; --fg:#e4e8ee; --muted:#9aa5b5; --accent:#8db4ea; --accent-soft:#22324a;
+  --pro:#8db4ea; --pro-soft:#203047; --dis:#e7a084; --dis-soft:#3a2720; --mark:#5a4b12; --mark-fg:#f5ecc8; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:14px;line-height:1.5;margin:0}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px;max-width:1400px;margin:0 auto;display:grid;gap:16px}
+header{display:grid;gap:10px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(24px,3.4vw,34px);margin:0;text-wrap:balance;letter-spacing:-.01em}
+.lede{color:var(--muted);max-width:75ch;margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13px;color:var(--muted)}
+.stats b{color:var(--fg);font-variant-numeric:tabular-nums;font-weight:600}
+nav{display:flex;gap:4px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+nav a{padding:8px 12px;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px;font-weight:500}
+nav a[aria-current="page"]{color:var(--fg);border-color:var(--accent)}
+nav a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.view[hidden]{display:none!important}
+.docs{display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:16px;align-items:start}
+@media (max-width:900px){.docs{grid-template-columns:1fr}}
+.side{display:grid;gap:10px;min-width:0}
+.filters{display:grid;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px}
+.filters label{display:grid;gap:3px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.filters .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+input,select{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:6px 8px;width:100%;text-transform:none;letter-spacing:0}
+.check{display:flex!important;align-items:center;gap:6px;text-transform:none!important;letter-spacing:0!important;font-size:13px!important;color:var(--fg)!important}
+.check input{width:auto}
+.count{font-size:12px;color:var(--muted)}
+.list{display:grid;gap:0;background:var(--panel);border:1px solid var(--line);border-radius:6px;max-height:70vh;overflow:auto}
+.item{display:grid;gap:3px;padding:9px 12px;border-bottom:1px solid var(--line);cursor:pointer;text-align:left;background:none;border-left:3px solid transparent;font:inherit;color:inherit;width:100%;border-top:0;border-right:0}
+.item:hover{background:var(--accent-soft)}
+.item[aria-selected="true"]{background:var(--accent-soft);border-left-color:var(--accent)}
+.meta{font-family:var(--mono);font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chip{font-size:11px;padding:1px 6px;border-radius:3px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.chip.P{background:var(--pro-soft);color:var(--pro);border-color:transparent}
+.chip.D{background:var(--dis-soft);color:var(--dis);border-color:transparent}
+.more{font:inherit;padding:8px;border:0;background:none;color:var(--accent);cursor:pointer}
+.doc{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px 20px;display:grid;gap:14px;min-width:0}
+.doc h2{font-family:var(--display);font-size:21px;line-height:1.3;margin:0;text-wrap:balance}
+.doc h3{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 6px}
+.codes{display:grid;gap:8px}
+.code{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:baseline;font-size:13.5px}
+.code q{quotes:"“" "”";}
+.note{font-size:12.5px;color:var(--muted)}
+.text{font-family:var(--display);font-size:16px;line-height:1.65;max-width:72ch;white-space:pre-wrap;overflow-wrap:anywhere}
+mark{background:var(--mark);color:var(--mark-fg);padding:0 1px;border-radius:2px}
+.empty{color:var(--muted);padding:30px 4px}
+a{color:var(--accent)}
+.timeline{display:grid;gap:0;background:var(--panel);border:1px solid var(--line);border-radius:6px}
+.ev{display:grid;grid-template-columns:110px 1fr auto;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line);align-items:baseline}
+@media (max-width:600px){.ev{grid-template-columns:1fr}}
+.ev .meta{font-size:12.5px}
+.ev.key{background:var(--accent-soft)}
+.btnlink{font:inherit;font-size:12.5px;background:none;border:1px solid var(--line);border-radius:4px;padding:3px 8px;color:var(--accent);cursor:pointer;white-space:nowrap}
+.tbl{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:500}
+td.n{font-variant-numeric:tabular-nums;text-align:right;font-family:var(--mono)}
+pre{font-family:var(--mono);font-size:12.5px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;overflow-x:auto;margin:0}
+.prose{max-width:75ch;display:grid;gap:10px}
+.prose p{margin:0}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Taiwan in FRUS, 1949–1951</h1>
+  <p class="lede">A searchable database of the US diplomatic record on Taiwan between the Communist victory in China and the first year of the Korean War. Every document in the eight core volumes of <i>Foreign Relations of the United States</i>, with AI-coded stances, the verbatim passage behind each code, and the checks made on them.</p>
+  <div class="stats" id="stats"></div>
+</header>
+<nav aria-label="Sections">
+  <a href="#documents" data-view="documents">Documents</a>
+  <a href="#timeline" data-view="timeline">Timeline</a>
+  <a href="#tables" data-view="tables">Tables and queries</a>
+  <a href="#about" data-view="about">How it was made</a>
+</nav>
+
+<section class="view" id="v-documents">
+  <div class="docs">
+    <div class="side">
+      <div class="filters">
+        <label for="q">Search headings and coded passages
+          <input id="q" type="search" placeholder="e.g. Seventh Fleet, Chusan, Acheson">
+        </label>
+        <label class="check" for="ft"><input id="ft" type="checkbox"> Also search full texts (loads about 8 MB)</label>
+        <div class="row">
+          <label for="set">Documents
+            <select id="set"><option value="tw">On Taiwan (1,036)</option><option value="core">Core: 5+ mentions</option><option value="periph">Peripheral: 1–4</option><option value="all">All 7,176</option></select>
+          </label>
+          <label for="per">Period
+            <select id="per"><option value="">Any</option><option value="p1_before_treaty">Before Feb 14, 1950</option><option value="p2_treaty_to_war">Feb 14 – Jun 24, 1950</option><option value="p3_after_war">From Jun 25, 1950</option></select>
+          </label>
+        </div>
+        <div class="row">
+          <label for="mc">Military commitment
+            <select id="mc"><option value="">Any</option><option value="P">Coded for</option><option value="D">Coded against</option><option value="any">Any code</option></select>
+          </label>
+          <label for="ag">Author agency
+            <select id="ag"><option value="">Any</option></select>
+          </label>
+        </div>
+        <label class="check" for="hrf"><input id="hrf" type="checkbox"> Only passages a person reviewed (40)</label>
+      </div>
+      <div class="count" id="count"></div>
+      <div class="list" id="list" role="listbox" aria-label="Documents"></div>
+    </div>
+    <article class="doc" id="doc" aria-live="polite"></article>
+  </div>
+</section>
+
+<section class="view" id="v-timeline" hidden>
+  <div class="prose"><p>The dated events the analysis turns on, each with the document that records it. Open a document to read it with its codes.</p></div>
+  <div class="timeline" id="tl"></div>
+</section>
+
+<section class="view" id="v-tables" hidden>
+  <div class="prose">
+    <p>The database is one SQLite file, <code>frus_taiwan_1949_1951.sqlite</code>, with a CSV copy of every table and a data dictionary. The files are in the <a href="https://github.com/peterlo920307/frus-taiwan-1949-1951/tree/main/data">data folder of this repository</a>; this page reads the same data.</p>
+  </div>
+  <div class="tbl"><table><thead><tr><th>Table</th><th>Rows</th><th>What a row is</th></tr></thead><tbody id="tb"></tbody></table></div>
+  <div class="prose"><p><b>Example queries</b></p></div>
+  <pre>-- Military-commitment codes for and against, by period (core documents)
+SELECT period, stance, COUNT(DISTINCT doc_id) AS documents
+FROM stance_codes
+WHERE taiwan_set = 'core' AND theme = 'military_commitment'
+GROUP BY period, stance;
+
+-- Arguments versus restatements after the war began
+SELECT function, code, COUNT(*) FROM mc_function
+WHERE period = 'p3_after_war' AND taiwan_set = 'core'
+GROUP BY function, code;
+
+-- What US officials expected for Taiwan in spring 1950
+SELECT date, doc_id, assess, quote FROM defensibility_codes
+WHERE speaker = 'US' AND assess IN ('F','H','U')
+  AND date BETWEEN '1950-04-16' AND '1950-06-24'
+ORDER BY date;</pre>
+</section>
+
+<section class="view" id="v-about" hidden>
+  <div class="prose">
+    <p><b>Sources.</b> FRUS volumes 1949 VII (parts 1 and 2), 1949 VIII, 1949 IX, 1950 VI, 1950 VII, 1951 VII (parts 1 and 2), from the Office of the Historian's TEI XML (public domain). Footnotes and editorial notes are left out of all counts. Aid figures come from the USAID Greenbook.</p>
+    <p><b>Selection.</b> A document is "on Taiwan" if its text names Formosa or Taiwan. The 253 that do so five or more times were coded twice; the 783 that do so one to four times were coded once.</p>
+    <p><b>Coding.</b> Google Gemini coded each document through TACIT, an open-source coding tool, under a written codebook: protect or disengage on five themes. Dates were masked. Each code had to quote the text; every quote was matched against the document. Claude (Anthropic) re-coded all core documents blind, classed each military-commitment code as an argument, a restatement or an assessment, and coded the comparison sets on Indochina, on Beijing and on whether Taiwan could hold.</p>
+    <p><b>Checks.</b> One person reviewed 40 passages and agreed with Gemini on the direction of 82% (Krippendorff's alpha 0.72) and with Claude on argument versus restatement for 97% (alpha 0.93). The reviewer could see the model codes. Every model used shows the same shift from before the treaty to after the war.</p>
+    <p><b>Limits.</b> FRUS is a selection made by historians, not the full archive. The codes are AI judgments, not a historian's; read the passages before relying on any single code.</p>
+  </div>
+</section>
+</div>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const AG={state_dept:'State Department',us_mission:'US mission abroad',military:'Military',nsc_cia:'NSC / CIA',white_house:'White House',eca:'ECA',foreign:'Foreign government',multilateral:'Multilateral',other:'Other'};
+const PER={p1_before_treaty:'before treaty',p2_treaty_to_war:'treaty to war',p3_after_war:'after war'};
+const THEME={strategic_value:'Strategic value',military_commitment:'Military commitment',political_support:'Political support',korea_link:'Korea link',international_solution:'International solution'};
+const FN={A:'argument',R:'restatement or execution',E:'assessment',X:'miscoded'};
+const DF={F:'will fall',H:'can hold',U:'uncertain'};
+let DOCS=[],BYID={},TEXT={},loaded={},shown=200,sel=null;
+const url=d=>{const [v,n]=d.id.split('_');return `https://history.state.gov/historicaldocuments/${v}/${n}`};
+const vol=v=>v.replace(/^frus(\d{4})v0?(\w+?)(p(\d))?$/,(m,y,n,p,pn)=>`FRUS ${y} ${roman(n)}${pn?` pt ${pn}`:''}`);
+function roman(n){const x=parseInt(n,10);if(isNaN(x))return n;return['','I','II','III','IV','V','VI','VII','VIII','IX'][x]||n}
+async function loadText(v){ if(loaded[v])return loaded[v]; loaded[v]=fetch(`data/text_${v}.json`).then(r=>r.ok?r.json():{}).then(j=>{Object.assign(TEXT,j);return j}).catch(()=>({})); return loaded[v]; }
+function mcOf(d){const s=new Set();d.c.forEach(c=>{if(c[0]==='military_commitment')s.add(c[1])});return s}
+function matches(d){
+  const set=$('#set').value, per=$('#per').value, mc=$('#mc').value, ag=$('#ag').value, q=$('#q').value.trim().toLowerCase();
+  if(set==='tw'&&!d.s)return false; if(set==='core'&&d.s!=='core')return false; if(set==='periph'&&d.s!=='periph')return false;
+  if(per&&periodOf(d.d)!==per)return false;
+  if(mc){const m=mcOf(d); if(mc==='any'?m.size===0:!m.has(mc))return false}
+  if(ag&&d.a!==ag)return false;
+  if($('#hrf').checked&&!d.hr.length)return false;
+  if(q){const hay=(d.h+' '+d.id+' '+d.c.map(c=>c[2]).join(' ')+' '+(($('#ft').checked&&TEXT[d.id])||'')).toLowerCase(); if(!hay.includes(q))return false}
+  return true;
+}
+function periodOf(dt){return dt<'1950-02-14'?'p1_before_treaty':dt<'1950-06-25'?'p2_treaty_to_war':'p3_after_war'}
+function chips(d){
+  const out=[]; const m=mcOf(d);
+  if(m.has('P'))out.push('<span class="chip P">military: for</span>'); if(m.has('D'))out.push('<span class="chip D">military: against</span>');
+  const other=new Set(d.c.filter(c=>c[0]!=='military_commitment').map(c=>c[0])); other.forEach(t=>out.push(`<span class="chip">${esc(THEME[t]||t)}</span>`));
+  if(d.hr.length)out.push('<span class="chip">reviewed</span>');
+  return out.join('');
+}
+function render(){
+  const res=DOCS.filter(matches);
+  $('#count').textContent=`${res.length.toLocaleString('en-US')} documents`;
+  const L=$('#list'); L.innerHTML='';
+  if(!res.length){L.innerHTML='<div class="empty">No document matches. Widen the period or clear the search.</div>';return}
+  res.slice(0,shown).forEach(d=>{
+    const b=document.createElement('button'); b.className='item'; b.setAttribute('role','option'); b.setAttribute('aria-selected',String(d.id===sel));
+    b.innerHTML=`<span class="meta">${d.d} · ${esc(vol(d.v))} · ${esc(d.id.split('_')[1])}</span><span>${esc(d.h)}</span><span class="chips">${chips(d)}</span>`;
+    b.onclick=()=>openDoc(d.id); L.appendChild(b);
+  });
+  if(res.length>shown){const m=document.createElement('button');m.className='more';m.textContent=`Show ${Math.min(200,res.length-shown)} more`;m.onclick=()=>{shown+=200;render()};L.appendChild(m)}
+}
+function highlight(text,quotes){
+  const spans=[]; const low=text;
+  quotes.filter(Boolean).forEach(q=>{const k=q.slice(0,60); let i=low.indexOf(k); if(i<0)return; let j=low.indexOf(q.slice(-40),i); const end=j>=0?j+Math.min(40,q.length):i+q.length; spans.push([i,Math.max(end,i+k.length)])});
+  spans.sort((a,b)=>a[0]-b[0]); let out='',p=0; spans.forEach(([a,b])=>{if(a<p)return; out+=esc(text.slice(p,a))+'<mark>'+esc(text.slice(a,b))+'</mark>'; p=b}); return out+esc(text.slice(p));
+}
+async function openDoc(id){
+  const d=BYID[id]; if(!d)return; sel=id; [...document.querySelectorAll('.item')].forEach(b=>b.setAttribute('aria-selected','false'));
+  const el=$('#doc');
+  const codes=d.c.map(c=>`<div class="code"><span class="chip ${c[1]}">${c[1]==='P'?'protect':'disengage'}</span><div><b>${esc(THEME[c[0]]||c[0])}</b> <span class="note">(${esc(c[3])})</span><br><q>${esc(c[2])}</q></div></div>`).join('');
+  const fns=d.f.map(f=>`<div class="code"><span class="chip ${f[0]}">${f[0]==='P'?'for':'against'}</span><div><b>${esc(FN[f[2]]||f[2])}</b>${f[1]?` · <q>${esc(f[1])}</q>`:''}<br><span class="note">${esc(f[3])}</span></div></div>`).join('');
+  const hr=d.hr.map(h=>`<div class="code"><span class="chip">reviewed</span><div><q>${esc(h[0])}</q><br><span class="note">Gemini: ${esc(h[1])} · reviewer: ${esc(h[2])}${h[3]?' / '+esc(h[3]):''}</span></div></div>`).join('');
+  const x=d.x.map(c=>`<div class="code"><span class="chip">${esc(c[0])}</span><div><b>${esc(c[1])}: ${esc(c[2])}</b><br><q>${esc(c[3])}</q></div></div>`).join('');
+  const df=d.df.map(c=>`<div class="code"><span class="chip">${esc(DF[c[0]]||c[0])}</span><div><q>${esc(c[3])}</q><br><span class="note">speaker: ${esc(c[1])} · basis: ${esc(c[2])}</span></div></div>`).join('');
+  el.innerHTML=`<div class="meta">${d.d} · ${esc(vol(d.v))}, ${esc(d.id.split('_')[1])} · ${esc(AG[d.a]||d.a||'agency not set')} · ${d.tw} Taiwan mentions · ${d.w.toLocaleString('en-US')} words</div>
+    <h2>${esc(d.h)}</h2>
+    <div><a href="${url(d)}" target="_blank" rel="noopener">Open on history.state.gov</a></div>
+    ${codes?`<section><h3>AI codes on Taiwan (Gemini)</h3><div class="codes">${codes}</div></section>`:''}
+    ${fns?`<section><h3>Military-commitment codes: argument or restatement (Claude)</h3><div class="codes">${fns}</div></section>`:''}
+    ${hr?`<section><h3>Human review</h3><div class="codes">${hr}</div></section>`:''}
+    ${df?`<section><h3>Could Taiwan hold? (Claude)</h3><div class="codes">${df}</div></section>`:''}
+    ${x?`<section><h3>Comparison codes (Claude)</h3><div class="codes">${x}</div></section>`:''}
+    <section><h3>Text</h3><div class="text" id="dtext">${d.t?'Loading the text…':'Full text is not in the database for this document. Open it on history.state.gov.'}</div></section>`;
+  if(d.t){await loadText(d.v); if(sel!==id)return; const t=TEXT[id]; $('#dtext').innerHTML=t?highlight(t,[...d.c.map(c=>c[2]),...d.f.map(f=>f[1]),...d.df.map(c=>c[3])]):'Text not found.'}
+  if(window.innerWidth<900)el.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function showView(v){
+  if(!['documents','timeline','tables','about'].includes(v))v='documents';
+  document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!=='v-'+v);
+  document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.dataset.view===v?'page':'false'));
+}
+const TDESC={documents:'One FRUS document: date, volume, heading, author agency, Taiwan mentions',document_text:'Full text of one document',stance_codes:'One AI code: theme, protect or disengage, verbatim quote',mc_function:'One military-commitment code classed as argument, restatement or assessment',argument_check:'Strict re-check of one argument code',model_checks:'One code from the blind Claude re-code of the core documents',human_review:'One passage judged by the human reviewer',indochina_codes:'One code in the Indochina comparison set',prc_codes:'One code on the US attitude to Beijing',defensibility_codes:'One sentence on whether Taiwan could hold',aid:'US aid to Taiwan and Korea in one fiscal year',events:'One dated event and its document',codebooks:'The rules given to the AI coders'};
+async function boot(){
+  window.addEventListener('hashchange',()=>showView(location.hash.slice(1))); showView(location.hash.slice(1));
+  document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>showView(a.dataset.view)));
+  $('#doc').innerHTML='<div class="empty">Loading the database…</div>';
+  const [docs,events,tables]=await Promise.all(['docs','events','tables'].map(n=>fetch(`data/${n}.json`).then(r=>r.json())));
+  DOCS=docs; docs.forEach(d=>BYID[d.id]=d);
+  const tw=docs.filter(d=>d.s).length, nc=docs.reduce((s,d)=>s+d.c.length,0), nh=docs.reduce((s,d)=>s+d.hr.length,0);
+  $('#stats').innerHTML=`<span><b>${docs.length.toLocaleString('en-US')}</b> documents</span><span><b>${tw.toLocaleString('en-US')}</b> on Taiwan</span><span><b>${nc.toLocaleString('en-US')}</b> coded passages</span><span><b>${nh}</b> reviewed by a person</span><span><b>${events.length}</b> key events</span>`;
+  const ags=[...new Set(docs.filter(d=>d.s).map(d=>d.a).filter(Boolean))].sort(); ags.forEach(a=>{const o=document.createElement('option');o.value=a;o.textContent=AG[a]||a;$('#ag').appendChild(o)});
+  $('#tb').innerHTML=tables.map(([t,n])=>`<tr><td><code>${esc(t)}</code></td><td class="n">${Number(n).toLocaleString('en-US')}</td><td>${esc(TDESC[t]||'')}</td></tr>`).join('');
+  const KEY=new Set(['1950-01-05','1950-02-14','1950-05-01','1950-05-30','1950-06-25','1950-06-27']);
+  $('#tl').innerHTML=events.map(([d,e,id])=>`<div class="ev${KEY.has(d)?' key':''}"><span class="meta">${d}</span><span>${esc(e)}</span>${id&&BYID[id]?`<button class="btnlink" data-id="${id}">Open ${esc(id.split('_')[1])}</button>`:id?`<a class="btnlink" href="https://history.state.gov/historicaldocuments/${id.split('_')[0]}/${id.split('_')[1]}" target="_blank" rel="noopener">history.state.gov</a>`:'<span></span>'}</div>`).join('');
+  $('#tl').addEventListener('click',e=>{const b=e.target.closest('button[data-id]'); if(!b)return; location.hash='documents'; showView('documents'); $('#set').value='all'; $('#q').value=''; render(); openDoc(b.dataset.id)});
+  ['#q','#set','#per','#mc','#ag','#hrf'].forEach(s=>$(s).addEventListener('input',()=>{shown=200;render()}));
+  $('#ft').addEventListener('change',async()=>{ if($('#ft').checked){$('#count').textContent='Loading full texts…'; await Promise.all([...new Set(docs.filter(d=>d.t).map(d=>d.v))].map(loadText))} shown=200; render(); });
+  render();
+  openDoc('frus1950v06_d177');
+}
+boot().catch(e=>{$('#doc').innerHTML=`<div class="empty">The data did not load (${esc(e.message)}). Reload the page.</div>`});
+})();
+</script>
+
+</body>
+</html>

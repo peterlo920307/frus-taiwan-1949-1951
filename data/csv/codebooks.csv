@@ -1,0 +1,206 @@
+name,source_file,text
+taiwan_stance,release/codebook.md,"# Codebook: US policy stance toward Taiwan in diplomatic documents, 1949-1951 (version 0.3.0)
+
+Codes what a US government document says the United States should do, or is doing, about Taiwan (Formosa). The unit of analysis is a passage written or endorsed by a US official. The polarity asks whether the passage leans toward protecting Taiwan from Communist control or toward disengaging from it. Five dimensions record what kind of argument the passage makes. FOUR GENERAL RULES apply to every dimension. (1) SPEAKER: code only what US officials themselves recommend, decide or report as US policy. What Chinese officials, Nationalist factions, Taiwanese groups or other governments believe, want or argue is NOT coded, even when it is about US policy (for example 'Wu's final conclusions were that the U.S. must furnish economic aid' or 'both groups believe our strategic requirements will compel us to keep Taiwan' are NOT coded). (2) SCOPE: a code needs a stance on whether the US should protect Taiwan from Communist control. Reports on Chinese domestic politics, Nationalist factional disputes, local Taiwanese politics, the movement of officials or legislators, or the state of Nationalist armies are NOT coded unless the US writer draws a conclusion for US policy toward Taiwan from them. (3) RISK: a warning about the risks or costs of committing US forces or aid is Disengage if it argues against the commitment, and is not coded if it only asks for further study. It is never Protect. (4) ONE CODE PER ARGUMENT: give each passage the single dimension that best fits; add a second dimension only when the passage makes two clearly different arguments. Do not split one sentence into several segments. FIVE FURTHER RULES. (5) WHO IS A US OFFICIAL: officials of the executive branch only (State Department and its missions, Defense, the Joint Chiefs, military commanders such as MacArthur, the White House, the NSC, the CIA, aid agencies). Members of Congress are not coded. A US official recording a foreign official's arguments in a memorandum of conversation is NOT endorsing them, and a question asked by a US official is not a position. (6) THE AUTHOR DECIDES: when the author reports recommendations by others, including US officials, and then states his own conclusion or decision, code only the author's conclusion. Reported US recommendations are coded only when the author draws no conclusion. (7) CODE BY MEANS: a document may favour denying Taiwan to the Communists while refusing military or visible involvement. Code each part by its means: refusing military or visible commitment is military_commitment D; a stated aim to deny Taiwan by diplomatic or economic means is political_support P. Proposals that mix poles are coded part by part. (8) NOT CODED: questions, requests for review or information; background restatements of earlier decisions unless the author argues from them; warnings that Nationalist attacks from Taiwan on the mainland could widen the war; US attitudes toward Taiwanese political groups, Formosan independence or Nationalist internal reform unless explicitly tied to keeping Taiwan out of Communist control. (9) ECONOMIC AID: economic aid to the government on Taiwan that the US approves or continues is political_support P, even when the text does not state its anti-Communist purpose.
+
+## Stances
+
+- Protect = the passage favours or reports US action, commitment or argument to keep Taiwan out of Communist control.
+- Disengage = the passage favours or reports staying out, accepting Taiwan's possible fall, or avoiding commitment to its defence or to the Nationalist government on it.
+
+## Themes (dimensions)
+
+### Strategic value of Taiwan (`strategic_value`)
+
+Claims about how much Taiwan matters to US security: its place in the Pacific defence line, its value to an enemy, or the cost of losing it.
+
+**Protect indicators**
+- Taiwan in Communist hands would threaten Japan, Okinawa, the Philippines or US forces
+- Taiwan described as part of the island chain or defence perimeter the US must hold
+- loss of Taiwan described as a blow to US prestige or to anti-Communist morale in Asia
+
+**Disengage indicators**
+- Taiwan described as not vital or not essential to US security
+- the US defence line drawn without Taiwan
+- the military value of Taiwan judged too small to justify the cost of defending it
+
+**Not coded**
+- A description of Taiwan's geography, ports or airfields with no judgement about US security is not coded.
+- An estimate that Taiwan will probably fall is not by itself Disengage; code it only if the passage draws a policy conclusion (for example, that the US should not intervene).
+
+### Military commitment (`military_commitment`)
+
+Use or refusal of US military means for Taiwan: naval or air forces, the Seventh Fleet, military aid and equipment, military advisers, bases.
+
+**Protect indicators**
+- the Seventh Fleet or other US forces ordered or proposed to prevent an attack on Taiwan
+- military aid, equipment or advisers for the forces on Taiwan approved or proposed
+- a survey or plan for defending Taiwan
+
+**Disengage indicators**
+- no US military aid or advice to the forces on Taiwan
+- no US bases on Taiwan and no use of US forces to defend it
+- military shipments to Taiwan held back or limited to what was already promised
+
+**Not coded**
+- Restraining Nationalist attacks on the mainland is not Disengage. Code only the part of the passage that bears on defending Taiwan.
+- Debate about sending Nationalist troops from Taiwan to fight in Korea is coded here only if it states what the US will do to defend Taiwan itself.
+- Routine reports of ship or troop movements with no US policy content are not coded.
+
+### Political support for the Nationalist government (`political_support`)
+
+Whether the US should back the Nationalist (Republic of China) government on Taiwan politically or economically: recognition, economic aid, diplomatic backing, confidence in its leaders.
+
+**Protect indicators**
+- continued recognition of, or diplomatic backing for, the Nationalist government
+- economic aid to Taiwan approved or proposed as a way to keep it out of Communist hands
+- a US representative sent to, or upgraded in, Taipei
+
+**Disengage indicators**
+- the US should not tie itself to Chiang Kai-shek or the Nationalist government
+- aid to the Nationalists described as wasted or hopeless
+- plans to reduce or withdraw US officials from Taiwan
+
+**Not coded**
+- Criticism of Nationalist corruption or inefficiency is not Disengage unless it leads to a recommendation to withhold support.
+- Economic aid continued while military aid is refused (as in January 1950) is coded P here and D under military commitment; do not merge them.
+- Statements by Nationalist officials asking for support are not coded unless a US official endorses or rejects them.
+
+### Link between Taiwan and Korea or regional security (`korea_link`)
+
+Passages that connect the fate of Taiwan to the war in Korea or to wider Communist expansion in Asia.
+
+**Protect indicators**
+- the attack on Korea shows Taiwan must now be protected
+- Taiwan treated as one front of a single Communist threat in Asia
+- defence of Taiwan tied to the security of US forces fighting in Korea
+
+**Disengage indicators**
+- Taiwan should be kept separate from the Korean question to avoid a wider war with China
+- Taiwan offered or considered as a concession for a settlement in Korea
+
+**Not coded**
+- A passage about Korea that does not mention or imply Taiwan is not coded.
+- Keeping the two questions separate in order to defend Taiwan more safely is P, not D; read the purpose.
+
+### International solutions and Taiwan's status (`international_solution`)
+
+Proposals to settle Taiwan's future through the United Nations, a peace treaty with Japan, trusteeship, neutralisation, or a statement that its status is undetermined.
+
+**Protect indicators**
+- Taiwan's status declared undetermined so that it is not handed to the People's Republic
+- UN trusteeship or neutralisation proposed to keep Taiwan out of Communist control
+
+**Disengage indicators**
+- Taiwan accepted as part of China under the Cairo Declaration in a way that would pass it to whoever governs China
+- the US willing to let the UN or a conference hand Taiwan to the People's Republic
+
+**Not coded**
+- Procedural UN business (agenda items, votes on other questions) with no position on Taiwan's future is not coded.
+- Reports of what other governments propose are not coded unless a US official endorses or rejects them.
+
+## Document stance
+
+A document's stance is computed from its verified codes: count the themes coded Protect and the themes coded Disengage (each theme counted once per stance). More Protect themes = P; more Disengage themes = D; a tie = mixed; no code = none (no US position on protecting Taiwan).
+"
+indochina,validation/indochina/codebook_indochina.md,"# Codebook: US policy stance toward Indochina in diplomatic documents, 1949-1951 (version 0.1, comparison case)
+
+Written to mirror the Taiwan codebook (release/codebook.md v0.3) so that the two cases can be compared. Codes what a US government
+document says the United States should do, or is doing, about Indochina (Vietnam, Laos, Cambodia; the French war against the
+Viet Minh). The polarity asks whether the passage leans toward COMMITTING the United States to keep Indochina out of Communist
+control (P = commit) or toward HOLDING BACK from that commitment (D = hold back).
+
+## General rules
+1. SPEAKER: code only what US executive-branch officials themselves recommend, decide or report as US policy (State Department and
+   missions, Defense, JCS, commanders, White House, NSC, CIA, aid agencies). Views of French, Vietnamese, British or other foreign
+   officials, and of members of Congress, are NOT coded, even when relayed in a US telegram. A question is not a position.
+2. SCOPE: a code needs a stance on whether the US should help keep Indochina out of Communist control. Reports on the fighting,
+   French or Vietnamese politics, or the Viet Minh are NOT coded unless the US writer draws a conclusion for US policy.
+3. RISK: a warning about the risks or costs of a US commitment is D if it argues against the commitment; never P.
+4. THE AUTHOR DECIDES: when the author reports others' recommendations and then concludes, code only the conclusion.
+5. CODE BY MEANS: code each part of a proposal by its means (military vs political/economic). Conditions are coded by what they
+   do: ""aid only if France grants real independence"" is D for military_commitment if it holds aid back now; P if aid is given
+   with the condition attached.
+6. NOT CODED: questions, requests for information, background restatements of earlier decisions unless the author argues from
+   them, routine administrative traffic.
+7. One code per theme-pole per document is enough; a document can have both poles.
+
+## Themes
+- strategic_value: how much Indochina matters to US security (P: its loss would expose Southeast Asia, ""domino"" reasoning,
+  key to containing China; D: not vital, peripheral, not worth US involvement).
+- military_commitment: US military aid, equipment, a military mission or advisers, naval visits, use of US forces
+  (P: approved or proposed; D: refused, deferred, limited, or US forces ruled out).
+- political_support: recognition of and backing for the Bao Dai government and the Associated States, or for France's role there;
+  economic aid (P: recognize, back, give economic aid; D: avoid identifying with French colonialism or Bao Dai, withhold
+  recognition or support until conditions are met).
+- international_solution: settlement through the UN, negotiations, or neutralisation (P: an international arrangement to keep
+  Indochina out of Communist hands; D: accepting a settlement that would pass it to the Viet Minh / Communists).
+
+## Document stance
+More P themes = P; more D themes = D; tie = mixed; none = none.
+"
+prc,validation/prc/codebook_prc.md,"# Codebook: US stance toward Communist China (the Peiping regime), 1949-1951 (version 0.1, exploratory)
+
+Codes what a US government document says the United States should do, or is doing, toward the Chinese Communist regime
+(the ""Peiping regime"", ""Chinese Communists"", from October 1949 the People's Republic of China). The question is whether the
+passage leans toward ACCOMMODATING the regime (keeping doors open, avoiding hostility, hoping to separate it from Moscow) or
+toward CONFRONTING it (isolating, pressuring, containing or fighting it).
+
+## General rules (apply to every theme)
+1. SPEAKER: code only what US executive-branch officials themselves recommend, decide or report as US policy (State Department
+   and missions, Defense, JCS, commanders, White House, NSC, CIA, aid agencies). Views of Chinese, British, Indian or other foreign
+   officials, and of members of Congress, are NOT coded, even when relayed in a US telegram. A question is not a position.
+2. SCOPE: the passage must state or imply a US course toward the Communist regime. Pure reporting on Chinese Communist
+   politics, troop movements, economic conditions or propaganda is NOT coded unless the US writer draws a conclusion for US policy.
+3. THE AUTHOR DECIDES: when the author reports others' recommendations and then concludes, code only the conclusion.
+4. TAIWAN IS NOT THIS CODEBOOK: whether the US should protect Taiwan is coded elsewhere. Code a Taiwan passage here only if it
+   states a course toward the Communist regime itself (e.g. ""we should not give Peiping a pretext"", ""Peiping must not be rewarded"").
+5. Background restatements of earlier policy are not coded unless the author argues from them.
+6. One code per theme-pole per document is enough; a document can have both poles (mixed).
+
+## Poles
+- A = Accommodate: recognition or keeping it open; trade and normal contact; keeping officials in Communist China; seating
+  Peiping in the UN or not opposing it; avoiding provocation; negotiation or a settlement with Peiping; hope of separating
+  Peiping from Moscow (""Titoism"", ""wedge""); restraint so as not to drive China into Soviet arms.
+- C = Confront: non-recognition; opposing Peiping's UN seat; trade controls, embargo, freezing assets; withdrawing officials in
+  protest; branding Peiping an aggressor; sanctions; covert or guerrilla action against it; military action against China;
+  treating it as a Soviet satellite to be contained.
+
+## Themes
+- recognition_un (recognition, diplomatic contact, officials in China, the UN seat)
+- economic (trade, export controls, shipping, embargo, assets)
+- soviet_link (whether Peiping can be separated from Moscow; satellite vs Titoist)
+- security (military restraint vs military, covert or sanctions pressure; aggression; negotiations to end the fighting)
+
+## Document stance
+Count themes coded A and themes coded C (each theme once per pole). More A = A, more C = C, tie = mixed, none = none.
+"
+defensibility,validation/defensibility/CODEBOOK.md,"# Codebook: assessments of whether Taiwan (Formosa) can hold against the Chinese Communists
+
+You code ONE target sentence at a time (context sentences are only for understanding). Dates are masked as [date]/[month]/[year]; do not guess them.
+
+## assess (required)
+Code the target's judgment about whether Taiwan would stay out of Chinese Communist control WITHOUT new US military action
+(US forces, fleet, US military aid beyond existing programmes).
+- F = falls: expects, predicts or fears that Taiwan will fall, be invaded successfully, collapse, be subverted, or be lost through defection; or says the Nationalists cannot hold it on their own. ""Unless the US intervenes it will fall"" = F.
+- H = holds: judges that the island can be held or defended, that an invasion would fail or is unlikely or costly enough to deter, or that Nationalist forces/morale/position are adequate or improving.
+- U = uncertain: an explicit balance, open question or conditional judgment (""may or may not"", ""depends on"", ""if the Nationalists put their house in order it could hold""), or the passage gives clear reasons both ways.
+- N = no such assessment: the sentence is about US policy choices, other islands, the mainland, Korea, procedures, or only reports an event (e.g. ""an attack was made on X"") without judging Taiwan's prospects.
+
+## speaker (required)
+- US = the judgment is made or endorsed by a US official (State, missions, military, CIA/NSC, White House), including an intelligence estimate.
+- OTHER = the judgment belongs to someone else (Chiang, Nationalist or Communist officials, British, Indian or other governments, the press, members of Congress), even if a US official records it.
+- NA = assess is N.
+
+## basis (required when assess is F, H or U; else NA)
+The main ground given: MIL (troops, navy, air force, equipment, amphibious capacity, geography), POL (morale, leadership, corruption, subversion, defection, popular support), EXT (Soviet help to the Communists, outside aid other than new US military action), MIXED (two or more), NONE (no ground given).
+
+## quote (required when assess is F, H or U)
+5 to 30 words copied EXACTLY, character for character, from the target sentence that carry the judgment. Empty when N.
+
+Examples
+- ""Formosa probably will be under Chinese Communist control by the end of 1950."" -> F, US (if a US estimate), NONE.
+- ""The Generalissimo told me the island could be held indefinitely."" -> H, OTHER, NONE.
+- ""With the forces now on the island and control of the strait, an invasion this year appears unlikely to succeed."" -> H, US, MIL.
+- ""The Department instructed the Consulate to report on the political situation in Taiwan."" -> N.
+"
