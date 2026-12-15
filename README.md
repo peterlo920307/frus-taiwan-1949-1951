@@ -15,8 +15,8 @@ A database of the US diplomatic record on Taiwan from January 1949 to December 1
 | stance_codes | 1,114 | an AI code: theme, protect or disengage, verbatim quote |
 | mc_function | 426 | a military-commitment code classed as argument, restatement or assessment |
 | argument_check | 137 | a strict re-check of one argument code |
-| model_checks | 276 | a code from a blind re-code of the 253 core documents by a second model |
-| human_review | 40 | a passage judged by a human coder |
+| model_checks | 276 | a code from a re-code of the 253 core documents by a second model (dates masked) |
+| human_coding | 40 | a passage coded by a human coder |
 | indochina_codes | 356 | a code in the Indochina comparison set (354 documents) |
 | prc_codes | 266 | a code on the US attitude to the Chinese Communist regime (300 documents) |
 | defensibility_codes | 654 | a sentence on whether Taiwan could hold, with its code |

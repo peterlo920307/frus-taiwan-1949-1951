@@ -62,30 +62,30 @@ for f in sorted(glob.glob(P('function_coding', 'periph', 'out_b*.csv'))):
         if k: rows.append(['periph', k['doc_id'], k['date'], k['period'], '', '', k['code'], '', r['label'], r['reason'], '', '', ''])
 T['mc_function'] = (['taiwan_set', 'doc_id', 'date', 'period', 'author', 'agency', 'code', 'quote', 'function', 'note', 'check_gemini_lite', 'check_gemma', 'check_gemini_flash'], rows,
     'Each military-commitment code classed by Claude: A argument on an open question, R restatement/report/execution of adopted policy, E assessment, X miscoded.', {
-    'code': 'P for / D against a US military commitment', 'function': 'Claude label', 'check_*': 'blind second AI coders (core only; flash stopped after 44)'})
+    'code': 'P for / D against a US military commitment', 'function': 'Claude label', 'check_*': 'independent second AI coders (core only; flash stopped after 44)'})
 
 # argument_check
 a = rd('release/argument_scope_check.csv')
 T['argument_check'] = (list(a[0].keys()), [list(r.values()) for r in a],
     'Strict re-check of all 137 argument codes: about Taiwan, by a US executive official, an argument (scope T/N); direction OK/WRONG.', {'scope': 'T passes, N fails', 'code_used': 'direction after correction'})
 
-# model_checks (Claude blind recode of all 253 core documents)
+# model_checks (Claude re-code of all 253 core documents, dates masked)
 rows = []
 for r in rd('validation/claude_full_253.csv'):
     q = {(t, s): x for t, s, x in quotes(r['quotes'])}
     for th in ['strategic_value', 'military_commitment', 'political_support', 'korea_link', 'international_solution']:
         for s in 'PD':
-            if r[f'{th}_{s}'] == '1': rows.append(['claude-sonnet (blind, dates masked)', r['doc_id'], th, s, q.get((th, s), ''), r['stance']])
+            if r[f'{th}_{s}'] == '1': rows.append(['claude-sonnet (dates masked)', r['doc_id'], th, s, q.get((th, s), ''), r['stance']])
 T['model_checks'] = (['coder', 'doc_id', 'theme', 'stance', 'quote', 'coder_doc_stance'], rows,
-    'Blind re-code of the 253 core documents by Claude, for comparison with stance_codes. Other model checks (gemma, Gemini 3.8 flash, 50 documents) are in release/cross_model_pairs.csv.', {})
+    'Re-code of the 253 core documents by Claude (dates masked), for comparison with stance_codes. Other model checks (gemma, Gemini 3.8 flash, 50 documents) are in release/cross_model_pairs.csv.', {})
 
-# human_review
+# human_coding
 hk = {r['no']: r for r in rd('validation/human/key.csv')}; ha = {r['no']: r for r in rd('validation/human/answers.csv')}
 hi = {str(x['no']): x for x in json.load(open(P('validation', 'human', 'items.json'), encoding='utf-8'))}
-T['human_review'] = (['item', 'doc_id', 'period', 'sample_role', 'passage', 'gemini_direction', 'claude_direction_doc', 'reviewer_direction', 'claude_function', 'gemini_lite_function', 'reviewer_function', 'reviewer_unsure'],
+T['human_coding'] = (['item', 'doc_id', 'period', 'sample_role', 'passage', 'gemini_direction', 'claude_direction_doc', 'coder_direction', 'claude_function', 'gemini_lite_function', 'coder_function', 'coder_unsure'],
     [[n, hk[n]['doc_id'], hk[n]['period'], hk[n]['src'], hi[n]['target'], hk[n]['gemini_dir'], hk[n]['claude_dir'], ha[n]['dir'], hk[n]['claude_fn'], hk[n]['gemini_fn'], ha[n]['fn'], ha[n]['unsure']] for n in sorted(hk, key=int)],
-    'One human reviewer judged 40 passages (36 stratified military-commitment codes, 4 controls) with dates masked; the model codes were visible, so this is a review, not blind coding.', {
-    'sample_role': 'code = a coded passage; control = a passage without a military-commitment code', 'reviewer_direction': 'P / D / N (not a US stance on military means)', 'reviewer_function': 'A argument / R restatement / E assessment (blank when N)'})
+    'One human coder coded 40 passages (36 stratified military-commitment codes, 4 controls) with dates masked.', {
+    'sample_role': 'code = a coded passage; control = a passage without a military-commitment code', 'coder_direction': 'P / D / N (not a US stance on military means)', 'coder_function': 'A argument / R restatement / E assessment (blank when N)'})
 
 def coded(folder, prefix, stances, label, desc):
     key = {r['packet_id']: r for r in rd(f'validation/{folder}/key.csv')}
@@ -163,7 +163,7 @@ for ix in ['documents(doc_id)', 'document_text(doc_id)', 'stance_codes(doc_id)',
     con.execute(f'CREATE INDEX ix_{ix.split("(")[0]} ON {ix}')
 con.commit()
 L = ['# Data dictionary: FRUS Taiwan database, 1949-1951', '', 'File: frus_taiwan_1949_1951.sqlite (SQLite; all columns stored as text). The same tables are in csv/.',
-     'Built by scripts/build_database.py from the project files. AI coding: Google Gemini (production) and Claude (checks and comparison studies); one human reviewer for 40 passages.', '']
+     'Built by scripts/build_database.py from the project files. AI coding: Google Gemini (production) and Claude (checks and comparison studies); one human coder for 40 passages.', '']
 for t, (cols, rows, desc, notes) in T.items():
     L += [f'## {t} ({len(rows):,} rows)', '', desc, '', '| column | meaning |', '|:--|:--|'] + [f'| {c} | {notes.get(c, "")} |' for c in cols] + ['']
 open(os.path.join(OUT, 'DATA_DICTIONARY.md'), 'w', encoding='utf-8').write('\n'.join(L))

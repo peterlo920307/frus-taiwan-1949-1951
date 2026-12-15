@@ -1,5 +1,5 @@
 name,source_file,text
-taiwan_stance,release/codebook.md,"# Codebook: US policy stance toward Taiwan in diplomatic documents, 1949-1951 (version 0.3.0)
+taiwan_stance,codebook.md,"# Codebook: US policy stance toward Taiwan in diplomatic documents, 1949-1951 (version 0.3.0)
 
 Codes what a US government document says the United States should do, or is doing, about Taiwan (Formosa). The unit of analysis is a passage written or endorsed by a US official. The polarity asks whether the passage leans toward protecting Taiwan from Communist control or toward disengaging from it. Five dimensions record what kind of argument the passage makes. FOUR GENERAL RULES apply to every dimension. (1) SPEAKER: code only what US officials themselves recommend, decide or report as US policy. What Chinese officials, Nationalist factions, Taiwanese groups or other governments believe, want or argue is NOT coded, even when it is about US policy (for example 'Wu's final conclusions were that the U.S. must furnish economic aid' or 'both groups believe our strategic requirements will compel us to keep Taiwan' are NOT coded). (2) SCOPE: a code needs a stance on whether the US should protect Taiwan from Communist control. Reports on Chinese domestic politics, Nationalist factional disputes, local Taiwanese politics, the movement of officials or legislators, or the state of Nationalist armies are NOT coded unless the US writer draws a conclusion for US policy toward Taiwan from them. (3) RISK: a warning about the risks or costs of committing US forces or aid is Disengage if it argues against the commitment, and is not coded if it only asks for further study. It is never Protect. (4) ONE CODE PER ARGUMENT: give each passage the single dimension that best fits; add a second dimension only when the passage makes two clearly different arguments. Do not split one sentence into several segments. FIVE FURTHER RULES. (5) WHO IS A US OFFICIAL: officials of the executive branch only (State Department and its missions, Defense, the Joint Chiefs, military commanders such as MacArthur, the White House, the NSC, the CIA, aid agencies). Members of Congress are not coded. A US official recording a foreign official's arguments in a memorandum of conversation is NOT endorsing them, and a question asked by a US official is not a position. (6) THE AUTHOR DECIDES: when the author reports recommendations by others, including US officials, and then states his own conclusion or decision, code only the author's conclusion. Reported US recommendations are coded only when the author draws no conclusion. (7) CODE BY MEANS: a document may favour denying Taiwan to the Communists while refusing military or visible involvement. Code each part by its means: refusing military or visible commitment is military_commitment D; a stated aim to deny Taiwan by diplomatic or economic means is political_support P. Proposals that mix poles are coded part by part. (8) NOT CODED: questions, requests for review or information; background restatements of earlier decisions unless the author argues from them; warnings that Nationalist attacks from Taiwan on the mainland could widen the war; US attitudes toward Taiwanese political groups, Formosan independence or Nationalist internal reform unless explicitly tied to keeping Taiwan out of Communist control. (9) ECONOMIC AID: economic aid to the government on Taiwan that the US approves or continues is political_support P, even when the text does not state its anti-Communist purpose.
 
@@ -103,7 +103,7 @@ Proposals to settle Taiwan's future through the United Nations, a peace treaty w
 
 A document's stance is computed from its verified codes: count the themes coded Protect and the themes coded Disengage (each theme counted once per stance). More Protect themes = P; more Disengage themes = D; a tie = mixed; no code = none (no US position on protecting Taiwan).
 "
-indochina,validation/indochina/codebook_indochina.md,"# Codebook: US policy stance toward Indochina in diplomatic documents, 1949-1951 (version 0.1, comparison case)
+indochina,codebook_indochina.md,"# Codebook: US policy stance toward Indochina in diplomatic documents, 1949-1951 (version 0.1, comparison case)
 
 Written to mirror the Taiwan codebook (release/codebook.md v0.3) so that the two cases can be compared. Codes what a US government
 document says the United States should do, or is doing, about Indochina (Vietnam, Laos, Cambodia; the French war against the
@@ -139,7 +139,7 @@ control (P = commit) or toward HOLDING BACK from that commitment (D = hold back)
 ## Document stance
 More P themes = P; more D themes = D; tie = mixed; none = none.
 "
-prc,validation/prc/codebook_prc.md,"# Codebook: US stance toward Communist China (the Peiping regime), 1949-1951 (version 0.1, exploratory)
+prc,codebook_prc.md,"# Codebook: US stance toward Communist China (the Peiping regime), 1949-1951 (version 0.1, exploratory)
 
 Codes what a US government document says the United States should do, or is doing, toward the Chinese Communist regime
 (the ""Peiping regime"", ""Chinese Communists"", from October 1949 the People's Republic of China). The question is whether the
@@ -175,7 +175,7 @@ toward CONFRONTING it (isolating, pressuring, containing or fighting it).
 ## Document stance
 Count themes coded A and themes coded C (each theme once per pole). More A = A, more C = C, tie = mixed, none = none.
 "
-defensibility,validation/defensibility/CODEBOOK.md,"# Codebook: assessments of whether Taiwan (Formosa) can hold against the Chinese Communists
+defensibility,CODEBOOK.md,"# Codebook: assessments of whether Taiwan (Formosa) can hold against the Chinese Communists
 
 You code ONE target sentence at a time (context sentences are only for understanding). Dates are masked as [date]/[month]/[year]; do not guess them.
 

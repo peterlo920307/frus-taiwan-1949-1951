@@ -11,7 +11,7 @@ for r in con.execute('select doc_id, theme, stance, quote, coding_method from st
 fn = defaultdict(list)
 for r in con.execute('select doc_id, code, quote, function, note from mc_function'): fn[r[0]].append([r[1], r[2], r[3], r[4]])
 hr = defaultdict(list)
-for r in con.execute('select doc_id, passage, gemini_direction, reviewer_direction, reviewer_function from human_review'): hr[r[0]].append(list(r)[1:])
+for r in con.execute('select doc_id, passage, gemini_direction, coder_direction, coder_function from human_coding'): hr[r[0]].append(list(r)[1:])
 cmp_ = defaultdict(list)
 for t, lab in [('indochina_codes', 'Indochina'), ('prc_codes', 'Beijing')]:
     for r in con.execute(f'select doc_id, theme, stance, quote from {t}'): cmp_[r[0]].append([lab, r[1], r[2], r[3]])
