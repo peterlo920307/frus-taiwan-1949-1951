@@ -42,7 +42,7 @@ Full text (footnotes removed) of every document that mentions Formosa/Taiwan, an
 
 ## stance_codes (1,114 rows)
 
-AI codes (Google Gemini, run through TACIT, the qualitative coding tool from our research lab; framework adapted as described in the article, Section 2.4) of US stance on Taiwan, one row per theme and stance found in a document, with the verbatim quote.
+AI codes (Google Gemini, run through FRUScode, our adaptation of TACIT, the qualitative coding tool from our research lab; framework adapted as described in the article, Section 2.4) of US stance on Taiwan, one row per theme and stance found in a document, with the verbatim quote.
 
 | column | meaning |
 |:--|:--|
