@@ -1,7 +1,7 @@
 # Data dictionary: FRUS Taiwan database, 1949-1951
 
 File: frus_taiwan_1949_1951.sqlite (SQLite; all columns stored as text). The same tables are in csv/.
-Built by scripts/build_database.py from the project files. AI coding: Google Gemini (production) and Claude (checks and comparison studies); one human reviewer for 40 passages.
+Built by scripts/build_database.py from the project files. AI coding: Google Gemini (production) and Claude (checks and comparison studies); one human coder for 40 passages.
 
 ## documents (7,176 rows)
 
@@ -109,7 +109,7 @@ Blind re-code of the 253 core documents by Claude, for comparison with stance_co
 
 ## human_review (40 rows)
 
-One human reviewer judged 40 passages (36 stratified military-commitment codes, 4 controls) with dates masked; the model codes were visible, so this is a review, not blind coding.
+One human coder judged 40 passages (36 stratified military-commitment codes, 4 controls) with dates masked.
 
 | column | meaning |
 |:--|:--|

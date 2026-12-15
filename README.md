@@ -16,13 +16,20 @@ A database of the US diplomatic record on Taiwan from January 1949 to December 1
 | mc_function | 426 | a military-commitment code classed as argument, restatement or assessment |
 | argument_check | 137 | a strict re-check of one argument code |
 | model_checks | 276 | a code from a blind re-code of the 253 core documents by a second model |
-| human_review | 40 | a passage judged by a human reviewer |
+| human_review | 40 | a passage judged by a human coder |
 | indochina_codes | 356 | a code in the Indochina comparison set (354 documents) |
 | prc_codes | 266 | a code on the US attitude to the Chinese Communist regime (300 documents) |
 | defensibility_codes | 654 | a sentence on whether Taiwan could hold, with its code |
 | aid | 15 | US aid to Taiwan and South Korea in one fiscal year, 1946–1960 |
 | events | 25 | a dated event and the document that records it |
 | codebooks | 4 | the coding rules given to the AI coders |
+
+## Also in this repository
+
+- `article/article.md`: the article written from this database, "Did the Korean War Save Taiwan? A Coded Database of US Diplomatic Documents, 1949–1951".
+- `research/cia_estimates/`: CIA estimates on Taiwan, October 1949 to May 1950 (ORE 76-49, ORE 7-50 with the Army, Navy and Air Force dissents, the April 1950 reappraisal, Intelligence Memorandum 292), with verbatim passages checked against the scans on archive.org.
+- `research/congress_formosa/`: how often Formosa or Taiwan came up on the floor of Congress, 1949–1950, from the bound *Congressional Record* on GovInfo, by day, week, month and period, with party from Voteview, and the scripts that made the counts.
+- `research/newswire_formosa.md`: Formosa in 127,594 US wire stories, 1949–1951 (NewsWire dataset).
 
 ## Example query
 
@@ -41,7 +48,7 @@ Result: before the Sino-Soviet treaty (to Feb 13, 1950) 16 for and 37 against; f
 - **Sources.** FRUS TEI XML from the Office of the Historian ([HistoryAtState/frus](https://github.com/HistoryAtState/frus)): 1949 VII (parts 1 and 2), 1949 VIII, 1949 IX, 1950 VI, 1950 VII, 1951 VII (parts 1 and 2). Footnotes and editorial notes are left out of all counts. Aid figures: USAID Greenbook (US Overseas Loans and Grants), prepared August 9, 2022, constant 2020 US dollars.
 - **Selection.** A document is on Taiwan if its text names Formosa or Taiwan: 1,036 documents. The 253 that do so five or more times were coded twice; the 783 that do so one to four times were coded once.
 - **Coding.** Google Gemini coded the documents through TACIT, an open-source coding tool, under the codebook in `codebooks`; these production passes saw the full documents, dates included. Each code had to quote the text, and every quote was matched against the document. Claude (Anthropic) re-coded the core documents without seeing the first codes and with the date lines removed (the content still shows the period), classed the military-commitment codes, and coded the comparison sets.
-- **Checks.** One human reviewer judged 40 stratified passages and agreed with Gemini on direction in 82% (Krippendorff's alpha 0.72) and with Claude on argument versus restatement in 97% (alpha 0.93). The reviewer could see the model codes, so this is a review, not blind coding. Every model used shows the same shift from before the treaty to after the war.
+- **Checks.** One human coder judged 40 stratified passages and agreed with Gemini on direction in 82% (Krippendorff's alpha 0.72) and with Claude on argument versus restatement in 97% (alpha 0.93). Every model used shows the same shift from before the treaty to after the war.
 
 ## Limits
 

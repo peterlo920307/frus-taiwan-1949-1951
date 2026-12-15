@@ -1,0 +1,7 @@
+period,senate_sitting_days,senate_days_with_text,senate_pages,senate_pages_with_mention,senate_pages_with_mention_per100,senate_days_with_mention,senate_mentions,senate_speaker_turns,senate_distinct_members,senate_member_days_R,senate_member_days_D,house_sitting_days,house_days_with_text,house_pages,house_pages_with_mention,house_pages_with_mention_per100,house_days_with_mention,house_mentions,house_speaker_turns,house_distinct_members,house_member_days_R,house_member_days_D
+P0 1949 session,186,16,9182,25,0.27,16,64,23,8,13,5,165,5,6279,6,0.1,5,9,6,5,3,2
+P1 Jan 3-Feb 14 1950 (Acheson statement debate; to Sino-Soviet treaty),28,28,1086,115,10.59,16,971,293,29,45,21,25,25,764,36,4.71,6,177,59,34,34,11
+P2 Feb 15-May 17 1950 (treaty to Dulles memo),64,64,3090,52,1.68,27,126,49,14,26,7,56,56,2402,14,0.58,10,16,13,10,6,5
+P3 May 18-Jun 24 1950 (Dulles/Rusk planning to war),26,26,1280,6,0.47,5,36,6,5,5,0,20,20,721,6,0.83,4,10,6,3,3,1
+"P4 Jun 25-Jul 31 1950 (war, 7th Fleet)",24,18,1391,81,5.82,17,407,91,24,36,8,21,18,952,40,4.2,14,82,36,24,20,8
+P5 after Jul 1950,61,35,3294,96,2.91,35,340,99,31,47,20,58,24,2507,37,1.48,24,78,38,26,21,6

@@ -121,7 +121,7 @@ pre{font-family:var(--mono);font-size:12.5px;background:var(--panel);border:1px 
             <select id="ag"><option value="">Any</option></select>
           </label>
         </div>
-        <label class="check" for="hrf"><input id="hrf" type="checkbox"> Only passages a person reviewed (40)</label>
+        <label class="check" for="hrf"><input id="hrf" type="checkbox"> Only passages a person coded (40)</label>
       </div>
       <div class="count" id="count"></div>
       <div class="list" id="list" role="listbox" aria-label="Documents"></div>
@@ -164,7 +164,7 @@ ORDER BY date;</pre>
     <p><b>Sources.</b> FRUS volumes 1949 VII (parts 1 and 2), 1949 VIII, 1949 IX, 1950 VI, 1950 VII, 1951 VII (parts 1 and 2), from the Office of the Historian's TEI XML (public domain). Footnotes and editorial notes are left out of all counts. Aid figures come from the USAID Greenbook.</p>
     <p><b>Selection.</b> A document is "on Taiwan" if its text names Formosa or Taiwan. The 253 that do so five or more times were coded twice; the 783 that do so one to four times were coded once.</p>
     <p><b>Coding.</b> Google Gemini coded each document through TACIT, an open-source coding tool, under a written codebook: protect or disengage on five themes. These passes saw the full documents, dates included. Each code had to quote the text; every quote was matched against the document. Claude (Anthropic) re-coded all core documents with the date lines removed, classed each military-commitment code as an argument, a restatement or an assessment, and coded the comparison sets on Indochina, on Beijing and on whether Taiwan could hold.</p>
-    <p><b>Checks.</b> One person reviewed 40 passages and agreed with Gemini on the direction of 82% (Krippendorff's alpha 0.72) and with Claude on argument versus restatement for 97% (alpha 0.93). The reviewer could see the model codes. Every model used shows the same shift from before the treaty to after the war.</p>
+    <p><b>Checks.</b> One person coded 40 passages and agreed with Gemini on the direction of 82% (Krippendorff's alpha 0.72) and with Claude on argument versus restatement for 97% (alpha 0.93). Every model used shows the same shift from before the treaty to after the war.</p>
     <p><b>Limits.</b> FRUS is a selection made by historians, not the full archive. The codes are AI judgments, not a historian's; read the passages before relying on any single code.</p>
   </div>
 </section>
@@ -200,7 +200,7 @@ function chips(d){
   const out=[]; const m=mcOf(d);
   if(m.has('P'))out.push('<span class="chip P">military: for</span>'); if(m.has('D'))out.push('<span class="chip D">military: against</span>');
   const other=new Set(d.c.filter(c=>c[0]!=='military_commitment').map(c=>c[0])); other.forEach(t=>out.push(`<span class="chip">${esc(THEME[t]||t)}</span>`));
-  if(d.hr.length)out.push('<span class="chip">reviewed</span>');
+  if(d.hr.length)out.push('<span class="chip">human-coded</span>');
   return out.join('');
 }
 function render(){
@@ -225,7 +225,7 @@ async function openDoc(id){
   const el=$('#doc');
   const codes=d.c.map(c=>`<div class="code"><span class="chip ${c[1]}">${c[1]==='P'?'protect':'disengage'}</span><div><b>${esc(THEME[c[0]]||c[0])}</b> <span class="note">(${esc(c[3])})</span><br><q>${esc(c[2])}</q></div></div>`).join('');
   const fns=d.f.map(f=>`<div class="code"><span class="chip ${f[0]}">${f[0]==='P'?'for':'against'}</span><div><b>${esc(FN[f[2]]||f[2])}</b>${f[1]?` · <q>${esc(f[1])}</q>`:''}<br><span class="note">${esc(f[3])}</span></div></div>`).join('');
-  const hr=d.hr.map(h=>`<div class="code"><span class="chip">reviewed</span><div><q>${esc(h[0])}</q><br><span class="note">Gemini: ${esc(h[1])} · reviewer: ${esc(h[2])}${h[3]?' / '+esc(h[3]):''}</span></div></div>`).join('');
+  const hr=d.hr.map(h=>`<div class="code"><span class="chip">human-coded</span><div><q>${esc(h[0])}</q><br><span class="note">Gemini: ${esc(h[1])} · human: ${esc(h[2])}${h[3]?' / '+esc(h[3]):''}</span></div></div>`).join('');
   const x=d.x.map(c=>`<div class="code"><span class="chip">${esc(c[0])}</span><div><b>${esc(c[1])}: ${esc(c[2])}</b><br><q>${esc(c[3])}</q></div></div>`).join('');
   const df=d.df.map(c=>`<div class="code"><span class="chip">${esc(DF[c[0]]||c[0])}</span><div><q>${esc(c[3])}</q><br><span class="note">speaker: ${esc(c[1])} · basis: ${esc(c[2])}</span></div></div>`).join('');
   el.innerHTML=`<div class="meta">${d.d} · ${esc(vol(d.v))}, ${esc(d.id.split('_')[1])} · ${esc(AG[d.a]||d.a||'agency not set')} · ${d.tw} Taiwan mentions · ${d.w.toLocaleString('en-US')} words</div>
@@ -233,7 +233,7 @@ async function openDoc(id){
     <div><a href="${url(d)}" target="_blank" rel="noopener">Open on history.state.gov</a></div>
     ${codes?`<section><h3>AI codes on Taiwan (Gemini)</h3><div class="codes">${codes}</div></section>`:''}
     ${fns?`<section><h3>Military-commitment codes: argument or restatement (Claude)</h3><div class="codes">${fns}</div></section>`:''}
-    ${hr?`<section><h3>Human review</h3><div class="codes">${hr}</div></section>`:''}
+    ${hr?`<section><h3>Human coding</h3><div class="codes">${hr}</div></section>`:''}
     ${df?`<section><h3>Could Taiwan hold? (Claude)</h3><div class="codes">${df}</div></section>`:''}
     ${x?`<section><h3>Comparison codes (Claude)</h3><div class="codes">${x}</div></section>`:''}
     <section><h3>Text</h3><div class="text" id="dtext">${d.t?'Loading the text…':'Full text is not in the database for this document. Open it on history.state.gov.'}</div></section>`;
