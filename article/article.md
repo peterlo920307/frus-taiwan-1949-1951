@@ -48,7 +48,9 @@ A count of mentions does not measure weight. NSC 48/2, which the President appro
 
 ### 2.4 Coding
 
-The stance codes come from TACIT, an open-source tool for qualitative coding, calling Google Gemini models. The codebook has two poles. Protect means the passage favours or reports US action to keep Taiwan out of Communist hands. Disengage means it favours staying out or accepting the island's fall. Five themes say what kind of argument a passage makes: strategic value, military commitment, political support for the Nationalists, a link to Korea, and international solutions. Nine rules settle hard cases. Only US executive-branch officials count; senators do not. A warning about risk is never Protect. Restraining Nationalist raids on the mainland is not Disengage.
+The coding framework is borrowed from TACIT (Theory-Anchored Coding with Interpretive Transparency), a qualitative coding tool built in our research lab and released on GitHub under the MIT licence (Chang, 2026). We kept its structure and rewrote its content. From TACIT we kept four parts: a codebook of themes crossed with two poles; for each theme, a definition, indicators for each pole and exclusion rules; a rule that every code must quote the sentence behind it, with each quote matched back to the document; and coding in fixed-length windows of text. We changed four things for this question. The themes: TACIT's built-in framework codes responsible innovation in four dimensions; we wrote five themes of US policy. The poles: Positive and Negative became Protect and Disengage. The rules: we wrote new exclusion rules for hard cases and revised them after two pilot rounds of 14 and 26 documents. The descriptors: each document also carries its period, volume type and agency. Google Gemini models did the coding through TACIT.
+
+The codebook has two poles. Protect means the passage favours or reports US action to keep Taiwan out of Communist hands. Disengage means it favours staying out or accepting the island's fall. Five themes say what kind of argument a passage makes: strategic value, military commitment, political support for the Nationalists, a link to Korea, and international solutions. Nine rules settle hard cases. Only US executive-branch officials count; senators do not. A warning about risk is never Protect. Restraining Nationalist raids on the mainland is not Disengage.
 
 Every code had to quote the sentence behind it. Each core document was coded twice by gemini-3.5-flash-lite, once reading the text in 3,000-character windows and once in 8,000-character windows. When the two passes disagreed on the document's stance, gemini-3.5-flash decided. The two passes agreed on 203 of 253 documents. The peripheral documents were coded once, with the 3,000-character window.
 
@@ -309,6 +311,8 @@ Voteview. Member lists, 81st Congress. voteview.com.
 ### Secondary sources
 
 Accinelli, R. (1996). *Crisis and commitment: United States policy toward Taiwan, 1950–1955*. University of North Carolina Press.
+
+Chang, H.-C. (2026). *TACIT: Theory-Anchored Coding with Interpretive Transparency* (Version 1.3.0) [Computer software]. MIT licence. Zenodo. https://doi.org/10.5281/zenodo.23224161. Source code: github.com/NYCU-FUN-TECH-LAB/TACIT.
 
 Chang, S.-Y. [張淑雅] (2011). *Hanzhan jiu Taiwan? Jiedu Meiguo dui Tai zhengce* [韓戰救臺灣？解讀美國對臺政策; Did the Korean War save Taiwan? Interpreting US policy toward Taiwan]. Acropolis (Weicheng). ISBN 978-986-87295-3-7. Not obtained; not discussed in this article.
 
