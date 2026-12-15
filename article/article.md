@@ -129,6 +129,18 @@ Date masking conceals the date line but not the content. Given 50 masked packets
 
 ## 4. Findings in chronological order
 
+**Box 1. Three ways of counting the balance of opinion**
+
+This article reports the balance on a US military commitment in three ways. They count different things, so they give different numbers for the same months.
+
+| Count | What is counted | Before the treaty | After June 25 |
+| :-- | :-- | :-- | :-- |
+| A. All codes | Core documents with at least one military-commitment code for, or against, a commitment (a document can appear on both sides) | 16 for, 37 against (30% for) | 76 for, 15 against (84%) |
+| B. Arguments only | Core military-commitment codes that Claude classed as arguments on an open question; restatements of adopted policy, assessments and miscodes are left out | 13 for, 10 against (57%) | 25 for, 8 against (76%) |
+| C. Arguments that pass the strict check | Documents, core and peripheral, whose argument codes passed a second check: about Taiwan, by a US executive official, and an argument | 13 for, 16 against (45%) | 44 for, 7 against (86%) |
+
+Count A shows how the government spoke, including the many telegrams that repeat the policy of the day: before the treaty, 21 of the 22 restatements opposed a commitment. Counts B and C leave those out and show how the question was argued. Count C is the main measure in this article, because every code in it was checked again and it includes the peripheral documents. All three counts show the same direction: the share for a commitment is higher after June 25 than before the treaty, and after June 25 it is above three quarters in every count.
+
 ### 4.1 1949: an evenly divided debate
 
 In 1949, the case for military assistance to Taiwan was made within the government, and it lost. The strict argument check counts 13 documents arguing for a commitment and 16 against before February 14, 1950 (45% for). By half-year, the split was 4 for and 6 against in January–June 1949, and 9 for and 10 against from July 1949 to February 13, 1950.
@@ -145,7 +157,7 @@ NSC 48/2, approved on December 30, settled the question for State. It held to de
 
 The President made the decision public on January 5, 1950. On the same day, Acheson told Senators Knowland and Smith that "anything further than that by way of increased military assistance or military advice is regarded as unnecessary on our part" (FRUS 1950 VI, doc. 127). A week later, in his Press Club speech, he drew a defense perimeter that excluded both Korea and Taiwan (Matray, 2002).
 
-Subsequent telegrams repeated this line, and the function coding classifies them as restatements. Of the 53 core military-commitment codes before February 14, 1950, 22 restate the policy of the day, and 21 of these oppose a commitment. On October 28, 1949, for example, the consul was instructed to inform Chiang that "The US Govt does not intend to commit any of its armed forces to the defense of the Island" (FRUS 1949 IX, doc. 438). Only 23 of the 53 codes argue an open question, 13 for and 10 against. (These are core codes before the strict check; the 13 for and 16 against in Section 4.1 are documents that passed the check, core and peripheral together.)
+Subsequent telegrams repeated this line, and the function coding classifies them as restatements. Of the 53 core military-commitment codes before February 14, 1950, 22 restate the policy of the day, and 21 of these oppose a commitment. On October 28, 1949, for example, the consul was instructed to inform Chiang that "The US Govt does not intend to commit any of its armed forces to the defense of the Island" (FRUS 1949 IX, doc. 438). Only 23 of the 53 codes argue an open question, 13 for and 10 against. (These are core codes before the strict check, count B in Box 1; the 13 for and 16 against in Section 4.1 are count C.)
 
 ### 4.3 The treaty and the wedge
 
@@ -205,7 +217,7 @@ The Greenbook records no US military aid obligations to the Nationalist governme
 
 The composition of writers did change. Mission reports fell from 42% of core documents before the treaty to 27% after June 25. In the raw agency field, the military wrote no core documents before the treaty and 8 after the outbreak of war. If new offices simply brought new views, the shift would merely reflect a change of writers.
 
-It does not. We decomposed the change in the share favoring a commitment into a within-agency component and a component attributable to the agency mix. Within-agency change accounts for 95% to 113% of the rise in every specification we tested: core and all documents, all codes and arguments only, and two agency groupings. Adding agency fixed effects to the clustered logistic regression changes the odds ratio for the post-war period only slightly (core: 11.7 without, 11.9 to 12.8 with). Within the State Department, military-commitment codes went from 8 for and 24 against before the treaty to 42 for and 8 against after June 25 (p < 0.001).
+It does not. We decomposed the change in the share favoring a commitment into a within-agency component and a component attributable to the agency mix. In plain terms: if each agency had written the same share of documents in every period, the rise would have been about as large, or slightly larger. Within-agency change accounts for 95% to 113% of the rise in every specification we tested (a figure above 100% means that the change in the mix of writers slightly worked against the rise): core and all documents, all codes and arguments only, and two agency groupings. Adding agency fixed effects to the clustered logistic regression changes the odds ratio for the post-war period only slightly (core: 11.7 without, 11.9 to 12.8 with). Within the State Department, military-commitment codes went from 8 for and 24 against before the treaty to 42 for and 8 against after June 25 (p < 0.001).
 
 One part of the story concerns individuals. The late-May turn within State came from two officials in new posts, Rusk and Dulles. In an agency count, both are simply "State". What changed in late May was who was handling the Far East file, not the view of the Department as a whole. After June 25, the arguments for a commitment came from a wide range of writers. Of the 25 core argument codes in favor, 13 came from State, 4 from missions, 3 from the military, 2 from the NSC or CIA, and 3 from the White House.
 
